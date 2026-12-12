@@ -1,0 +1,24 @@
+2026-12-12 06:41:48,409 INFO fetching prices
+2026-12-12 06:41:49,340 INFO downloaded pp-2025.csv (175.0 MB)
+2026-12-12 06:41:49,677 INFO downloaded pp-2026.csv (92.6 MB)
+2026-12-12 06:41:53,600 INFO sales: 758,919 London sales
+2026-12-12 06:41:53,663 INFO fetching postcodes
+2026-12-12 06:41:54,322 INFO postcodes: 180,830 London postcodes
+2026-12-12 06:41:54,323 INFO fetching hpi
+2026-12-12 06:41:55,779 INFO downloaded uk-hpi.csv (35.2 MB)
+2026-12-12 06:41:56,022 INFO hpi: 61,833 rows up to 2026-09-01
+2026-12-12 06:41:56,022 INFO fetching rents
+2026-12-12 06:41:56,359 INFO downloaded pipr.xlsx (18.9 MB)
+2026-12-12 06:42:05,796 INFO rents: 32 boroughs for 2026-10-01
+2026-12-12 06:42:05,796 INFO fetching crime
+2026-12-12 06:42:07,424 INFO crime: archive unchanged since Tue, 08 Dec 2026 15:07:53 GMT
+2026-12-12 06:42:08,716 INFO crime: 1,116,132 records, 2025-11 to 2026-10
+2026-12-12 06:42:08,717 INFO fetching schools
+2026-12-12 06:42:13,655 INFO downloaded gias.csv (64.8 MB)
+2026-12-12 06:42:14,200 INFO schools: 2252 primary and secondary schools
+2026-12-12 06:42:14,200 INFO fetching osm
+2026-12-12 06:42:16,776 WARNING osm: no complete answer (https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0); https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0); https://overpass-api.de/api/interpreter: incomplete answer (0 elements)), using the cached file
+2026-12-12 06:42:16,807 INFO osm: {'supermarket': 1409, 'station': 693}
+2026-12-12 06:42:19,316 INFO build: 758,773 sales, 685,622 homes, 38,535 streets
+2026-12-12 06:42:23,125 INFO export: streets.json 6.3 MB for 38535 streets
+2026-12-12 06:42:42,582 INFO export: detail files for 275 postcode districts
