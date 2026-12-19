@@ -1,0 +1,24 @@
+2026-12-19 10:59:55,865 INFO fetching prices
+2026-12-19 10:59:57,802 INFO downloaded pp-2025.csv (175.0 MB)
+2026-12-19 10:59:58,783 INFO downloaded pp-2026.csv (92.6 MB)
+2026-12-19 11:00:01,024 INFO sales: 758,919 London sales
+2026-12-19 11:00:01,068 INFO fetching postcodes
+2026-12-19 11:00:01,431 INFO postcodes: 180,830 London postcodes
+2026-12-19 11:00:01,432 INFO fetching hpi
+2026-12-19 11:00:02,621 INFO downloaded uk-hpi.csv (35.4 MB)
+2026-12-19 11:00:02,770 INFO hpi: 61,995 rows up to 2026-10-01
+2026-12-19 11:00:02,770 INFO fetching rents
+2026-12-19 11:00:03,332 INFO downloaded pipr.xlsx (19.0 MB)
+2026-12-19 11:00:08,932 INFO rents: 32 boroughs for 2026-11-01
+2026-12-19 11:00:08,932 INFO fetching crime
+2026-12-19 11:00:10,704 INFO crime: archive unchanged since Tue, 08 Dec 2026 15:07:53 GMT
+2026-12-19 11:00:11,513 INFO crime: 1,116,132 records, 2025-11 to 2026-10
+2026-12-19 11:00:11,514 INFO fetching schools
+2026-12-19 11:00:16,160 INFO downloaded gias.csv (64.8 MB)
+2026-12-19 11:00:16,543 INFO schools: 2252 primary and secondary schools
+2026-12-19 11:00:16,544 INFO fetching osm
+2026-12-19 11:00:19,246 WARNING osm: no complete answer (https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0); https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0); https://overpass-api.de/api/interpreter: 406 Client Error: Not Acceptable for url: https://overpass-api.de/api/interpreter), using the cached file
+2026-12-19 11:00:19,266 INFO osm: {'supermarket': 1409, 'station': 693}
+2026-12-19 11:00:21,012 INFO build: 758,773 sales, 685,622 homes, 38,535 streets
+2026-12-19 11:00:23,455 INFO export: streets.json 6.3 MB for 38535 streets
+2026-12-19 11:00:33,922 INFO export: detail files for 275 postcode districts
