@@ -1,0 +1,24 @@
+2026-12-26 06:42:02,501 INFO fetching prices
+2026-12-26 06:42:04,923 INFO downloaded pp-2025.csv (175.0 MB)
+2026-12-26 06:42:05,396 INFO downloaded pp-2026.csv (92.6 MB)
+2026-12-26 06:42:08,066 INFO sales: 758,919 London sales
+2026-12-26 06:42:08,097 INFO fetching postcodes
+2026-12-26 06:42:08,551 INFO postcodes: 180,830 London postcodes
+2026-12-26 06:42:08,551 INFO fetching hpi
+2026-12-26 06:42:09,647 INFO downloaded uk-hpi.csv (35.4 MB)
+2026-12-26 06:42:09,820 INFO hpi: 61,995 rows up to 2026-10-01
+2026-12-26 06:42:09,820 INFO fetching rents
+2026-12-26 06:42:10,731 INFO downloaded pipr.xlsx (19.0 MB)
+2026-12-26 06:42:16,755 INFO rents: 32 boroughs for 2026-11-01
+2026-12-26 06:42:16,755 INFO fetching crime
+2026-12-26 06:42:18,275 INFO crime: archive unchanged since Tue, 08 Dec 2026 15:07:53 GMT
+2026-12-26 06:42:19,156 INFO crime: 1,116,132 records, 2025-11 to 2026-10
+2026-12-26 06:42:19,157 INFO fetching schools
+2026-12-26 06:42:27,170 INFO downloaded gias.csv (64.8 MB)
+2026-12-26 06:42:27,591 INFO schools: 2252 primary and secondary schools
+2026-12-26 06:42:27,592 INFO fetching osm
+2026-12-26 06:42:27,592 INFO osm: using the cached file from the last 7 days
+2026-12-26 06:42:27,612 INFO osm: {'supermarket': 1404, 'station': 693}
+2026-12-26 06:42:29,468 INFO build: 758,773 sales, 685,622 homes, 38,535 streets
+2026-12-26 06:42:32,200 INFO export: streets.json 6.3 MB for 38535 streets
+2026-12-26 06:42:44,174 INFO export: detail files for 275 postcode districts
